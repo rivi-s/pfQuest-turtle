@@ -61,6 +61,9 @@ do -- items
 
   -- Update correct drop rate for Moonlit Charm (https://octowow.st/db/?item=42381)
   pfDB["items"]["data-turtle"][42381]["U"] = { [63144] = 100, [63145] = 100, [63172] = 100, [63173] = 100 }
+
+  -- Update correct drop rate for Elunaris Relic (https://octowow.st/db/?item=42336)
+  pfDB["items"]["data-turtle"][42336]["O"] = { [2020420] = 100 }
 end
 
 do -- item use requirements
