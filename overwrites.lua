@@ -49,6 +49,9 @@ do -- items
 
   -- Update correct drop rate for Bloodred Crystal (https://octowow.st/db/?item=42133)
   pfDB["items"]["data-turtle"][42133]["U"] = { [62988] = 100 }
+
+  -- Update correct drop rate for Foulheart Hooves (https://octowow.st/db/?item=42137)
+  pfDB["items"]["data-turtle"][42137]["U"] = { [62810] = 60, [62811] = 60, [62812] = 60 }
 end
 
 do -- item use requirements
