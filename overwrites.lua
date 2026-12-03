@@ -37,12 +37,18 @@ do -- items
 
   -- Disable vendor sale for Simple Wood and update drop rate from survival woodcutting
   pfDB["items"]["data-turtle"][4470] = { ["O"] = { [2020267] = 100, [2020268] = 100, [2020269] = 100, [2020270] = 100, [2020271] = 100, [2020272] = 100, [2020273] = 100, [2020274] = 100, [2020275] = 100, [2020276] = 100, [2020277] = 100, [2020278] = 100, [2020279] = 100, [2020280] = 100, [2020281] = 100, [2020301] = 100 } }
+  
   -- Update drop rate for Bright Wood from tree
   pfDB["items"]["data-turtle"][42007] = { ["O"] = { [2020282] = 100, [2020283] = 100, [2020284] = 100, [2020285] = 100, [2020286] = 100, [2020287] = 100 } }
+  
   -- Update drop rate for Shade Wood from tree
   pfDB["items"]["data-turtle"][42008] = { ["O"] = { [2020288] = 100, [2020289] = 100, [2020290] = 100, [2020291] = 100, [2020292] = 100, [2020293] = 100, [2020294] = 100, [2020295] = 100, [2020296] = 100, [2020297] = 100, [2020309] = 100 } }
+  
   -- Update drop rate for Star Wood from tree
   pfDB["items"]["data-turtle"][11291] = { ["O"] = { [2020299] = 100, [2020300] = 25 } }
+
+  -- Update correct drop rate for Bloodred Crystal (https://octowow.st/db/?item=42133)
+  pfDB["items"]["data-turtle"][42133]["U"] = { [62988] = 100 }
 end
 
 do -- item use requirements
