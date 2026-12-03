@@ -282,6 +282,20 @@ do -- quests
 
   -- Disable incomplete Crown of the Earth quest chain (https://octowow.st/db/?quest=920)
   pfDB["quests"]["data-turtle"][934]["race"] = 0
+
+  -- Replace dummy script with actual NPC for below quests
+  -- Patience is the Key (https://octowow.st/db/?quest=40801)
+  pfDB["quests"]["data-turtle"][40801]["obj"]["U"] = { 61143, 61147 }
+  -- Pressure is the Key (https://octowow.st/db/?quest=40807)
+  pfDB["quests"]["data-turtle"][40807]["obj"]["U"] = { 61143, 61147 }
+  -- Words of Wisdom (https://octowow.st/db/?quest=40799)
+  pfDB["quests"]["data-turtle"][40799]["obj"]["U"] = { 4407, 6706, 4267, 3838 }
+  -- The Family Name (https://octowow.st/db/?quest=40800)
+  pfDB["quests"]["data-turtle"][40800]["obj"]["U"] = { 12676 }
+  -- To The Darkest Places (https://octowow.st/db/?quest=41694)
+  pfDB["quests"]["data-turtle"][41694]["obj"]["U"] = { 62557, 62558, 62559 }
+  -- Explosives Make My Heart Go BOOM! (https://octowow.st/db/?quest=41698)
+  pfDB["quests"]["data-turtle"][41698]["obj"]["O"] = { 2020178, 2020179, 2020180 }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
