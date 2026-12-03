@@ -279,6 +279,9 @@ do -- quests
   -- Disable incomplete quest Join the League! (https://octowow.st/db/?quest=55100) and Help the League? (https://octowow.st/db/?quest=55101) 
   pfDB["quests"]["data-turtle"][55100]["race"] = 0
   pfDB["quests"]["data-turtle"][55101]["race"] = 0
+
+  -- Disable incomplete Crown of the Earth quest chain (https://octowow.st/db/?quest=920)
+  pfDB["quests"]["data-turtle"][934]["race"] = 0
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
