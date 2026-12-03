@@ -52,6 +52,9 @@ do -- items
 
   -- Update correct drop rate for Foulheart Hooves (https://octowow.st/db/?item=42137)
   pfDB["items"]["data-turtle"][42137]["U"] = { [62810] = 60, [62811] = 60, [62812] = 60 }
+
+  -- Update correct drop rate for Elder's Missive (https://octowow.st/db/?item=42138)
+  pfDB["items"]["data-turtle"][42138]["U"] = { [62990] = 100 }
 end
 
 do -- item use requirements
