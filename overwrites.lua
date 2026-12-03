@@ -296,6 +296,28 @@ do -- quests
   pfDB["quests"]["data-turtle"][41694]["obj"]["U"] = { 62557, 62558, 62559 }
   -- Explosives Make My Heart Go BOOM! (https://octowow.st/db/?quest=41698)
   pfDB["quests"]["data-turtle"][41698]["obj"]["O"] = { 2020178, 2020179, 2020180 }
+
+  -- Quest not show up in minimap due to missing start and end quest giver
+  -- Raw Draenethyst Formation (https://octowow.st/db/?quest=41908)
+  pfDB["quests"]["data-turtle"][41908]["start"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41908]["end"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41908]["obj"] = { ["I"] = { 42001 } }
+  -- Glowing Draenethyst Cluster (https://octowow.st/db/?quest=41909)
+  pfDB["quests"]["data-turtle"][41909]["start"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41909]["end"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41909]["obj"] = { ["I"] = { 42015 } }
+  -- Hooves and Horns, Clad in Red (https://octowow.st/db/?quest=41914)
+  pfDB["quests"]["data-turtle"][41914]["start"] = { ["U"] = { 62920 } }
+  pfDB["quests"]["data-turtle"][41914]["end"] = { ["U"] = { 62986 } }
+  pfDB["quests"]["data-turtle"][41914]["obj"] = { ["I"] = { 42137, 42138 } }
+  -- Answers from Father (https://octowow.st/db/?quest=41915)
+  pfDB["quests"]["data-turtle"][41915]["start"] = { ["U"] = { 62986 } }
+  pfDB["quests"]["data-turtle"][41915]["end"] = { ["U"] = { 62850 } }
+  pfDB["quests"]["data-turtle"][41915]["obj"] = { ["U"] = { 62850 } }
+  -- A Student's Determination (https://octowow.st/db/?quest=41917)
+  pfDB["quests"]["data-turtle"][41917]["start"] = { ["U"] = { 62850 } }
+  pfDB["quests"]["data-turtle"][41917]["end"] = { ["U"] = { 62986 } }
+  pfDB["quests"]["data-turtle"][41917]["obj"] = { ["U"] = { 62986 } }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
