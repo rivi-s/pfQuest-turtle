@@ -20,6 +20,29 @@ do -- items
   -- corresponding tower captain.
   pfDB["items"]["data-turtle"][60602]["U"] = { [60729] = 100 }
   pfDB["items"]["data-turtle"][60603]["U"] = { [60730] = 100 }
+
+  -- Change items drop rate for The Plaguewood (https://octowow.st/db/?quest=41942) according to octowow's DB
+  pfDB["items"]["data-turtle"][42212]["U"] = { [8523] = 60, [8524] = 60, [8525] = 60, [8530] = 60, [8543] = 60, [62337] = 60 }
+  pfDB["items"]["data-turtle"][42213]["O"] = { [2020311] = 100 }
+
+  -- Fix Belgar & Chief Rnarl's location for Pestering the Pesterhide quest (https://octowow.st/db/?quest=40082)
+  pfDB["items"]["data-turtle"][60376] = { ["U"] = { [91716] = 100 } }
+  pfDB["items"]["data-turtle"][60377] = { ["U"] = { [91717] = 100 } }
+
+  -- Update cragtusk boar to drop chunk of meat for quest Dwindling Supplies (https://octowow.st/db/?quest=40136)
+  pfDB["items"]["data-turtle"][60196] = { ["U"] = { [1191] = 100, [91987] = 100 } }
+
+  -- Change item drop rate to 100% for Dark Iron Aggression (https://octowow.st/db/?quest=41905)
+  pfDB["items"]["data-turtle"][42072]["O"] = { [2020263] = 100 }
+
+  -- Disable vendor sale for Simple Wood and update drop rate from survival woodcutting
+  pfDB["items"]["data-turtle"][4470] = { ["O"] = { [2020267] = 100, [2020268] = 100, [2020269] = 100, [2020270] = 100, [2020271] = 100, [2020272] = 100, [2020273] = 100, [2020274] = 100, [2020275] = 100, [2020276] = 100, [2020277] = 100, [2020278] = 100, [2020279] = 100, [2020280] = 100, [2020281] = 100, [2020301] = 100 } }
+  -- Update drop rate for Bright Wood from tree
+  pfDB["items"]["data-turtle"][42007] = { ["O"] = { [2020282] = 100, [2020283] = 100, [2020284] = 100, [2020285] = 100, [2020286] = 100, [2020287] = 100 } }
+  -- Update drop rate for Shade Wood from tree
+  pfDB["items"]["data-turtle"][42008] = { ["O"] = { [2020288] = 100, [2020289] = 100, [2020290] = 100, [2020291] = 100, [2020292] = 100, [2020293] = 100, [2020294] = 100, [2020295] = 100, [2020296] = 100, [2020297] = 100, [2020309] = 100 } }
+  -- Update drop rate for Star Wood from tree
+  pfDB["items"]["data-turtle"][11291] = { ["O"] = { [2020299] = 100, [2020300] = 25 } }
 end
 
 do -- item use requirements
@@ -223,6 +246,18 @@ do -- quests
   -- The extractor scripts did not catch those, as the objetive is filled via a Gossip on use.
   pfDB["quests"]["data-turtle"][41682]["obj"]["O"] = { 2020173 }
 
+  -- Missing item objective for quest The Plaguewood (https://octowow.st/db/?quest=41942)
+  pfDB["quests"]["data-turtle"][41942]["obj"] = { ["I"] = { 42212, 42213 } }
+
+  -- Missing Pre-Quest for Covert Ops - Beta (https://octowow.st/db/?quest=1080). Disable for now as there is discrepancy between Octo and Raven's DB.
+  --pfDB["quests"]["data-turtle"][1080]["pre"] = { 1079 }
+
+  -- Fix pointing to correct NPC for Sleepwalking at Day (https://octowow.st/db/?quest=40567)
+  pfDB["quests"]["data-turtle"][40567]["obj"]["U"] = { 52017 }
+
+  -- Disable incomplete quest Join the League! (https://octowow.st/db/?quest=55100) and Help the League? (https://octowow.st/db/?quest=55101) 
+  pfDB["quests"]["data-turtle"][55100]["race"] = 0
+  pfDB["quests"]["data-turtle"][55101]["race"] = 0
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
