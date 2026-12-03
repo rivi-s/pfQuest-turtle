@@ -615,7 +615,7 @@ pfDB.quests.repeatable = {
   [41128] = true, [41328] = true, [41329] = true, [41330] = true, [41331] = true, [41332] = true, [41345] = true, [41346] = true,
   [50215] = true, [50220] = true, [50311] = true, [50313] = true, [50316] = true, [50318] = true, [60030] = true, [60031] = true,
   [60032] = true, [60033] = true, [60034] = true, [60035] = true, [60036] = true, [80219] = true, [80352] = true, [80353] = true,
-  [80369] = true, [80374] = true, [80379] = true, [80386] = true, [80740] = true,
+  [80369] = true, [80374] = true, [80379] = true, [80386] = true, [80740] = true, [41908] = true, [41909] = true, [41949] = true,
 }
 
 -- Book of the Ancients: use Gem of the Serpent at the Serpent Statue to
