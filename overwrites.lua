@@ -296,6 +296,8 @@ do -- quests
   pfDB["quests"]["data-turtle"][41694]["obj"]["U"] = { 62557, 62558, 62559 }
   -- Explosives Make My Heart Go BOOM! (https://octowow.st/db/?quest=41698)
   pfDB["quests"]["data-turtle"][41698]["obj"]["O"] = { 2020178, 2020179, 2020180 }
+  -- The Legend Comes To Life! (https://octowow.st/db/?quest=40782)
+  pfDB["quests"]["data-turtle"][40782]["obj"]["U"] = { 61172, 61169, 61170 }
 
   -- Quest not show up in minimap due to missing start and end quest giver
   -- Raw Draenethyst Formation (https://octowow.st/db/?quest=41908)
