@@ -300,6 +300,8 @@ do -- quests
   pfDB["quests"]["data-turtle"][40782]["obj"]["U"] = { 61172, 61169, 61170 }
    -- Life Comes To The Legend! (https://octowow.st/db/?quest=40783)
   pfDB["quests"]["data-turtle"][40783]["obj"]["U"] = { 61168, 61171, 61173 }
+  -- The Icy Menace (https://octowow.st/db/?quest=50321)
+  pfDB["quests"]["data-turtle"][50321]["obj"]["U"] = { 3391, 2496, 391, 2529 }
 
   -- Quest not show up in minimap due to missing start and end quest giver
   -- Raw Draenethyst Formation (https://octowow.st/db/?quest=41908)
