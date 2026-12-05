@@ -324,6 +324,9 @@ do -- quests
   pfDB["quests"]["data-turtle"][41917]["start"] = { ["U"] = { 62850 } }
   pfDB["quests"]["data-turtle"][41917]["end"] = { ["U"] = { 62986 } }
   pfDB["quests"]["data-turtle"][41917]["obj"] = { ["U"] = { 62986 } }
+
+  -- Add NPC Shivering Moonkin Hatchling location to quest Bracing The Inevitable (https://octowow.st/db/?quest=50318)
+  pfDB["quests"]["data-turtle"][50318]["obj"] = { ["I"] = { 51248 }, ["U"] = { 50637 } }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
