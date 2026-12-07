@@ -330,6 +330,9 @@ do -- quests
 
   -- Add NPC Shivering Moonkin Hatchling location to quest Bracing The Inevitable (https://octowow.st/db/?quest=50318)
   pfDB["quests"]["data-turtle"][50318]["obj"] = { ["I"] = { 51248 }, ["U"] = { 50637 } }
+
+  -- Add Highborne Wraith klill unit for The Lost Tablets (https://octowow.st/db/?quest=80290)
+  pfDB["quests"]["data-turtle"][80290]["obj"] = { ["I"] = { 81358 }, ["U"] = { 91808 } }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
