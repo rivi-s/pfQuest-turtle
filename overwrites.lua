@@ -333,6 +333,9 @@ do -- quests
 
   -- Add Highborne Wraith klill unit for The Lost Tablets (https://octowow.st/db/?quest=80290)
   pfDB["quests"]["data-turtle"][80290]["obj"] = { ["I"] = { 81358 }, ["U"] = { 91808 } }
+
+  -- Add Thalo's Skeleton object for The Shadow Well (https://octowow.st/db/?quest=80291)
+  pfDB["quests"]["data-turtle"][80291]["obj"] = { ["O"] = { 181584 }, ["U"] = { 70891 } }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
