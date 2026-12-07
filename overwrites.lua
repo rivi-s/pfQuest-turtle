@@ -86,6 +86,9 @@ do -- units/npcs
   -- Correct Farseer Greka's Stonetalon position.
   pfDB["units"]["data-turtle"][62197]["coords"] = { { 48.4, 68.9, 406, 120 } }
 
+  -- Highborne Wraith coordination (https://octowow.st/db/?npc=91808)
+  pfDB["units"]["data-turtle"][91808]["coords"] = { { 13, 75.6, 85, 300 } }
+
   -- Correct Razorgust's spawn at Windtorn Crest.
   pfDB["units"]["data-turtle"][62195]["coords"] = { { 29.5, 18.5, 406, 120 } }
 
