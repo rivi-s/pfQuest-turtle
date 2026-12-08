@@ -1373,3 +1373,17 @@ do
     if quest then quest.pre = required end
   end
 end
+
+
+-- The Great Iqa'quluk requires the Moonfish before Tonlok accepts the turn-in.
+pfDB.quests.requireClientCompletion[41983] = true
+local moonfishQuests = pfDB.quests["data-turtle"]
+if moonfishQuests and moonfishQuests[41983] then
+  moonfishQuests[41983].obj = moonfishQuests[41983].obj or {}
+  moonfishQuests[41983].obj.I = { 42271 }
+end
+
+-- Raven players report Bonepickers also drop Vulture Gizzards.
+-- Use the documented 40% for Bonepicker until Raven's rate is confirmed.
+local gizzard = pfDB.items["data-turtle"] and pfDB.items["data-turtle"][8396]
+if gizzard and gizzard.U then gizzard.U[5983] = 40 end
