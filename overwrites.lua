@@ -336,6 +336,9 @@ do -- quests
 
   -- Add Thalo's Skeleton object for The Shadow Well (https://octowow.st/db/?quest=80291)
   pfDB["quests"]["data-turtle"][80291]["obj"] = { ["O"] = { 181584 }, ["U"] = { 70891 } }
+
+  -- Add Eliza's grave object for Bride of the Embalmer (https://octowow.st/db/?quest=253)
+  pfDB["quests"]["data-turtle"][253]["obj"] = { ["I"] = { 2382 }, ["O"] = { 51708 } }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
