@@ -37,12 +37,33 @@ do -- items
 
   -- Disable vendor sale for Simple Wood and update drop rate from survival woodcutting
   pfDB["items"]["data-turtle"][4470] = { ["O"] = { [2020267] = 100, [2020268] = 100, [2020269] = 100, [2020270] = 100, [2020271] = 100, [2020272] = 100, [2020273] = 100, [2020274] = 100, [2020275] = 100, [2020276] = 100, [2020277] = 100, [2020278] = 100, [2020279] = 100, [2020280] = 100, [2020281] = 100, [2020301] = 100 } }
+  
   -- Update drop rate for Bright Wood from tree
   pfDB["items"]["data-turtle"][42007] = { ["O"] = { [2020282] = 100, [2020283] = 100, [2020284] = 100, [2020285] = 100, [2020286] = 100, [2020287] = 100 } }
+  
   -- Update drop rate for Shade Wood from tree
   pfDB["items"]["data-turtle"][42008] = { ["O"] = { [2020288] = 100, [2020289] = 100, [2020290] = 100, [2020291] = 100, [2020292] = 100, [2020293] = 100, [2020294] = 100, [2020295] = 100, [2020296] = 100, [2020297] = 100, [2020309] = 100 } }
+  
   -- Update drop rate for Star Wood from tree
   pfDB["items"]["data-turtle"][11291] = { ["O"] = { [2020299] = 100, [2020300] = 25 } }
+
+  -- Update correct drop rate for Bloodred Crystal (https://octowow.st/db/?item=42133)
+  pfDB["items"]["data-turtle"][42133]["U"] = { [62988] = 100 }
+
+  -- Update correct drop rate for Foulheart Hooves (https://octowow.st/db/?item=42137)
+  pfDB["items"]["data-turtle"][42137]["U"] = { [62810] = 60, [62811] = 60, [62812] = 60 }
+
+  -- Update correct drop rate for Elder's Missive (https://octowow.st/db/?item=42138)
+  pfDB["items"]["data-turtle"][42138]["U"] = { [62990] = 100 }
+
+  -- Update correct drop rate for Foulheart Horn (https://octowow.st/db/?item=42221)
+  pfDB["items"]["data-turtle"][42221]["U"] = { [62810] = 15, [62811] = 15, [62812] = 15 }
+
+  -- Update correct drop rate for Moonlit Charm (https://octowow.st/db/?item=42381)
+  pfDB["items"]["data-turtle"][42381]["U"] = { [63144] = 100, [63145] = 100, [63172] = 100, [63173] = 100 }
+
+  -- Update correct drop rate for Elunaris Relic (https://octowow.st/db/?item=42336)
+  pfDB["items"]["data-turtle"][42336]["O"] = { [2020420] = 100 }
 end
 
 do -- item use requirements
@@ -64,6 +85,9 @@ do -- units/npcs
 
   -- Correct Farseer Greka's Stonetalon position.
   pfDB["units"]["data-turtle"][62197]["coords"] = { { 48.4, 68.9, 406, 120 } }
+
+  -- Highborne Wraith coordination (https://octowow.st/db/?npc=91808)
+  pfDB["units"]["data-turtle"][91808]["coords"] = { { 13, 75.6, 85, 300 } }
 
   -- Correct Razorgust's spawn at Windtorn Crest.
   pfDB["units"]["data-turtle"][62195]["coords"] = { { 29.5, 18.5, 406, 120 } }
@@ -258,6 +282,63 @@ do -- quests
   -- Disable incomplete quest Join the League! (https://octowow.st/db/?quest=55100) and Help the League? (https://octowow.st/db/?quest=55101) 
   pfDB["quests"]["data-turtle"][55100]["race"] = 0
   pfDB["quests"]["data-turtle"][55101]["race"] = 0
+
+  -- Disable incomplete Crown of the Earth quest chain (https://octowow.st/db/?quest=920)
+  pfDB["quests"]["data-turtle"][934]["race"] = 0
+
+  -- Replace dummy script with actual NPC for below quests
+  -- Patience is the Key (https://octowow.st/db/?quest=40801)
+  pfDB["quests"]["data-turtle"][40801]["obj"]["U"] = { 61143, 61147 }
+  -- Pressure is the Key (https://octowow.st/db/?quest=40807)
+  pfDB["quests"]["data-turtle"][40807]["obj"]["U"] = { 61143, 61147 }
+  -- Words of Wisdom (https://octowow.st/db/?quest=40799)
+  pfDB["quests"]["data-turtle"][40799]["obj"]["U"] = { 4407, 6706, 4267, 3838 }
+  -- The Family Name (https://octowow.st/db/?quest=40800)
+  pfDB["quests"]["data-turtle"][40800]["obj"]["U"] = { 12676 }
+  -- To The Darkest Places (https://octowow.st/db/?quest=41694)
+  pfDB["quests"]["data-turtle"][41694]["obj"]["U"] = { 62557, 62558, 62559 }
+  -- Explosives Make My Heart Go BOOM! (https://octowow.st/db/?quest=41698)
+  pfDB["quests"]["data-turtle"][41698]["obj"]["O"] = { 2020178, 2020179, 2020180 }
+  -- The Legend Comes To Life! (https://octowow.st/db/?quest=40782)
+  pfDB["quests"]["data-turtle"][40782]["obj"]["U"] = { 61172, 61169, 61170 }
+   -- Life Comes To The Legend! (https://octowow.st/db/?quest=40783)
+  pfDB["quests"]["data-turtle"][40783]["obj"]["U"] = { 61168, 61171, 61173 }
+  -- The Icy Menace (https://octowow.st/db/?quest=50321)
+  pfDB["quests"]["data-turtle"][50321]["obj"]["U"] = { 3391, 2496, 391, 2529 }
+
+  -- Quest not show up in minimap due to missing start and end quest giver
+  -- Raw Draenethyst Formation (https://octowow.st/db/?quest=41908)
+  pfDB["quests"]["data-turtle"][41908]["start"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41908]["end"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41908]["obj"] = { ["I"] = { 42001 } }
+  -- Glowing Draenethyst Cluster (https://octowow.st/db/?quest=41909)
+  pfDB["quests"]["data-turtle"][41909]["start"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41909]["end"] = { ["U"] = { 62851 } }
+  pfDB["quests"]["data-turtle"][41909]["obj"] = { ["I"] = { 42015 } }
+  -- Hooves and Horns, Clad in Red (https://octowow.st/db/?quest=41914)
+  pfDB["quests"]["data-turtle"][41914]["start"] = { ["U"] = { 62920 } }
+  pfDB["quests"]["data-turtle"][41914]["end"] = { ["U"] = { 62986 } }
+  pfDB["quests"]["data-turtle"][41914]["obj"] = { ["I"] = { 42137, 42138 } }
+  -- Answers from Father (https://octowow.st/db/?quest=41915)
+  pfDB["quests"]["data-turtle"][41915]["start"] = { ["U"] = { 62986 } }
+  pfDB["quests"]["data-turtle"][41915]["end"] = { ["U"] = { 62850 } }
+  pfDB["quests"]["data-turtle"][41915]["obj"] = { ["U"] = { 62850 } }
+  -- A Student's Determination (https://octowow.st/db/?quest=41917)
+  pfDB["quests"]["data-turtle"][41917]["start"] = { ["U"] = { 62850 } }
+  pfDB["quests"]["data-turtle"][41917]["end"] = { ["U"] = { 62986 } }
+  pfDB["quests"]["data-turtle"][41917]["obj"] = { ["U"] = { 62986 } }
+
+  -- Add NPC Shivering Moonkin Hatchling location to quest Bracing The Inevitable (https://octowow.st/db/?quest=50318)
+  pfDB["quests"]["data-turtle"][50318]["obj"] = { ["I"] = { 51248 }, ["U"] = { 50637 } }
+
+  -- Add Highborne Wraith klill unit for The Lost Tablets (https://octowow.st/db/?quest=80290)
+  pfDB["quests"]["data-turtle"][80290]["obj"] = { ["I"] = { 81358 }, ["U"] = { 91808 } }
+
+  -- Add Thalo's Skeleton object for The Shadow Well (https://octowow.st/db/?quest=80291)
+  pfDB["quests"]["data-turtle"][80291]["obj"] = { ["O"] = { 181584 }, ["U"] = { 70891 } }
+
+  -- Add Eliza's grave object for Bride of the Embalmer (https://octowow.st/db/?quest=253)
+  pfDB["quests"]["data-turtle"][253]["obj"] = { ["I"] = { 2382 }, ["O"] = { 51708 } }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
@@ -555,7 +636,7 @@ pfDB.quests.repeatable = {
   [41128] = true, [41328] = true, [41329] = true, [41330] = true, [41331] = true, [41332] = true, [41345] = true, [41346] = true,
   [50215] = true, [50220] = true, [50311] = true, [50313] = true, [50316] = true, [50318] = true, [60030] = true, [60031] = true,
   [60032] = true, [60033] = true, [60034] = true, [60035] = true, [60036] = true, [80219] = true, [80352] = true, [80353] = true,
-  [80369] = true, [80374] = true, [80379] = true, [80386] = true, [80740] = true,
+  [80369] = true, [80374] = true, [80379] = true, [80386] = true, [80740] = true, [41908] = true, [41909] = true, [41949] = true,
 }
 
 -- Book of the Ancients: use Gem of the Serpent at the Serpent Statue to
