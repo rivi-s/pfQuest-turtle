@@ -97,6 +97,9 @@ do -- units/npcs
   -- Correct Razorgust's spawn at Windtorn Crest.
   pfDB["units"]["data-turtle"][62195]["coords"] = { { 29.5, 18.5, 406, 120 } }
 
+  --Update Kegdesh Foulmantle location (https://octowow.st/db/?npc=60906)
+  pfDB["units"]["data-turtle"][60906]["coords"] = { { 87.8, 28.5, 3, 300 } }
+
   -- Replace the obsolete Renegade Air Elemental cluster with the current
   -- player-surveyed Windtorn Crest pass spawns.
   pfDB["units"]["data-turtle"][62194]["coords"] = {
