@@ -6,6 +6,11 @@
 do -- area trigger
 end
 
+do -- objecs
+  -- Update Redbrand Archive coordination (https://octowow.st/db/?object=2010929)
+  pfDB["objects"]["data-turtle"][2010929]["coords"] = { { 72.1, 86.1, 3, 300 } }
+end
+
 do -- items
   -- Sara's Comb is obtained by interacting with Sara Flenning.
   pfDB["items"]["data-turtle"][41695]["U"] = { [62490] = 100 }
