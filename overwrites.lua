@@ -347,6 +347,9 @@ do -- quests
 
   -- Add Eliza's grave object for Bride of the Embalmer (https://octowow.st/db/?quest=253)
   pfDB["quests"]["data-turtle"][253]["obj"] = { ["I"] = { 2382 }, ["O"] = { 51708 } }
+
+  -- Disable quest Replacement Phial (https://octowow.st/db/?quest=3375) after done Restoring the Necklace (https://octowow.st/db/?quest=2204)
+  pfDB["quests"]["data-turtle"][2204]["close"] = { 3375 }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
