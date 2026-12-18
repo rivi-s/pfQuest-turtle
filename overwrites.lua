@@ -61,8 +61,8 @@ do -- items
   -- Update correct drop rate for Elder's Missive (https://octowow.st/db/?item=42138)
   pfDB["items"]["data-turtle"][42138]["U"] = { [62990] = 100 }
 
-  -- Update correct drop rate for Foulheart Horn (https://octowow.st/db/?item=42221)
-  pfDB["items"]["data-turtle"][42221]["U"] = { [62810] = 15, [62811] = 15, [62812] = 15 }
+  -- Update correct drop rate for Foulheart Horn (https://database.ravencraft.io/item/42221)
+  pfDB["items"]["data-turtle"][42221]["U"] = { [62810] = 65, [62811] = 65, [62812] = 65 }
 
   -- Update correct drop rate for Moonlit Charm (https://octowow.st/db/?item=42381)
   pfDB["items"]["data-turtle"][42381]["U"] = { [63144] = 100, [63145] = 100, [63172] = 100, [63173] = 100 }
@@ -348,8 +348,8 @@ do -- quests
   -- Add Eliza's grave object for Bride of the Embalmer (https://octowow.st/db/?quest=253)
   pfDB["quests"]["data-turtle"][253]["obj"] = { ["I"] = { 2382 }, ["O"] = { 51708 } }
 
-  -- Disable quest Replacement Phial (https://octowow.st/db/?quest=3375) after done Restoring the Necklace (https://octowow.st/db/?quest=2204)
-  pfDB["quests"]["data-turtle"][2204]["close"] = { 3375 }
+  -- Disable quest Replacement Phial (https://octowow.st/db/?quest=3375) after done Restoring the Necklace (https://octowow.st/db/?quest=2361)
+  --pfDB["quests"]["data-turtle"][2361]["close"] = { 3375 }
 end
 
 -- Explicit profession ranks from the Turtle server quest templates.
